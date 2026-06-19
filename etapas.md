@@ -101,3 +101,6 @@ Segurança
 ETAPA 25
 
 Otimizações
+
+
+Tem que ir tudo
